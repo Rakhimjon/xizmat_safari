@@ -1,0 +1,18 @@
+needYaml: false
+copyToClipboard: true
+savedFile: ""
+skipFiles: [
+  '/.',
+  '.html',
+  '.htm',
+  '.freezed.dart',
+  '.g.dart',
+  '.gr.dart',
+  '.res.dart',
+  '.config.dart',
+]
+includePaths: [
+  lib/infrastructure/services/di_module.dart,
+  lib/infrastructure/services/cache,
+  lib/infrastructure/services/http,
+]
